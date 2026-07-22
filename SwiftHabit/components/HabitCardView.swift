@@ -1,3 +1,11 @@
+//
+//  HabitCardView.swift
+//  SwiftHabit
+//
+//  Created by Usman Ansari on 20/07/2026.
+//
+
+
 import SwiftUI
 
 struct HabitCardView: View {
@@ -26,7 +34,7 @@ struct HabitCardView: View {
             Spacer()
 
             Button {
-                // Phase 5 wires this to a real toggle via HabitStore
+
             } label: {
                 Image(systemName: habit.isCompletedToday ? "checkmark.circle.fill" : "circle")
                     .font(.system(size: 28))

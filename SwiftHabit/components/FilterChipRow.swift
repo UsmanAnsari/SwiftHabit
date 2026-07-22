@@ -1,3 +1,11 @@
+//
+//  FilterChipRow.swift
+//  SwiftHabit
+//
+//  Created by Usman Ansari on 20/07/2026.
+//
+import SwiftUI
+
 struct FilterChipRow: View {
     @Binding var selected: Filter
 

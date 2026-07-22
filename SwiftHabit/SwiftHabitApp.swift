@@ -11,7 +11,7 @@ import SwiftUI
 struct SwiftHabitApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HabitListScreen()
         }
     }
 }
