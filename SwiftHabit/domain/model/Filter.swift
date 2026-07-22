@@ -4,6 +4,7 @@
 //
 //  Created by Usman Ansari on 20/07/2026.
 //
+import Foundation
 
 enum Filter: String, CaseIterable {
     case all = "All"

@@ -7,7 +7,8 @@
 import SwiftUI
 
 struct FilterChipRow: View {
-    @Binding var selected: Filter
+    let selected: Filter
+    let onSelect: (Filter) -> Void
 
     var body: some View {
         HStack(spacing: 8) {
@@ -20,12 +21,12 @@ struct FilterChipRow: View {
                         Capsule().fill(selected == option ? Color.accentColor : Color.secondary.opacity(0.15))
                     )
                     .foregroundStyle(selected == option ? .white : .primary)
-                    .onTapGesture { selected = option }
+                    .onTapGesture { onSelect(option) }
             }
         }
     }
 }
 
 #Preview {
-    FilterChipRow(selected: .constant(.all))
+    FilterChipRow(selected: .all, onSelect: { _ in })
 }
