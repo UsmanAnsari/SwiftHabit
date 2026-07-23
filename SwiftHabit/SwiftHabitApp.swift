@@ -6,12 +6,26 @@
 //
 
 import SwiftUI
+import SwiftData
 
 @main
 struct SwiftHabitApp: App {
-    var body: some Scene {
-        WindowGroup {
-            ContentView()
+    let container: ModelContainer
+        let store: HabitStore
+
+        init() {
+            do {
+                container = try ModelContainer(for: Habit.self, HabitCompletion.self)
+            } catch {
+                fatalError("Failed to create ModelContainer: \(error)")
+            }
+            store = HabitStore(modelContext: container.mainContext)
+        }
+
+        var body: some Scene {
+            WindowGroup {
+                HabitListScreen(store: store)
+            }
+            .modelContainer(container)
         }
     }
-}

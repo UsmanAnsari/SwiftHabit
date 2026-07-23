@@ -29,20 +29,31 @@
 		09716D96300EA644000E05D4 /* SwiftHabitUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SwiftHabitUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		09E142E3301108EE003B4684 /* Exceptions for "SwiftHabit" folder in "SwiftHabitTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				data/HabitStore.swift,
+				domain/model/Filter.swift,
+				domain/model/Habit.swift,
+				domain/model/HabitCompletion.swift,
+				domain/model/HabitIntent.swift,
+				domain/model/HabitWithStreak.swift,
+				domain/model/WeekDay.swift,
+				domain/usecase/BuildWeeklyGrid.swift,
+				domain/usecase/CalculateStreak.swift,
+			);
+			target = 09716D8B300EA644000E05D4 /* SwiftHabitTests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		09716D81300EA643000E05D4 /* SwiftHabit */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				09E142E3301108EE003B4684 /* Exceptions for "SwiftHabit" folder in "SwiftHabitTests" target */,
+			);
 			path = SwiftHabit;
-			sourceTree = "<group>";
-		};
-		09716D8F300EA644000E05D4 /* SwiftHabitTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = SwiftHabitTests;
-			sourceTree = "<group>";
-		};
-		09716D99300EA644000E05D4 /* SwiftHabitUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = SwiftHabitUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -76,8 +87,6 @@
 			isa = PBXGroup;
 			children = (
 				09716D81300EA643000E05D4 /* SwiftHabit */,
-				09716D8F300EA644000E05D4 /* SwiftHabitTests */,
-				09716D99300EA644000E05D4 /* SwiftHabitUITests */,
 				09716D80300EA643000E05D4 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -130,9 +139,6 @@
 			dependencies = (
 				09716D8E300EA644000E05D4 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				09716D8F300EA644000E05D4 /* SwiftHabitTests */,
-			);
 			name = SwiftHabitTests;
 			packageProductDependencies = (
 			);
@@ -152,9 +158,6 @@
 			);
 			dependencies = (
 				09716D98300EA644000E05D4 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				09716D99300EA644000E05D4 /* SwiftHabitUITests */,
 			);
 			name = SwiftHabitUITests;
 			packageProductDependencies = (
